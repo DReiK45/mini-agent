@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mini-agent"
+version = "0.1.0"
+description = "Маленький ИИ-агент: цель -> план -> инструменты -> ответ"
+requires-python = ">=3.10"
+authors = [{ name = "DReiK45" }]
+license = { text = "MIT" }
+
+[project.scripts]
+mini-agent = "mini_agent.cli:main"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
